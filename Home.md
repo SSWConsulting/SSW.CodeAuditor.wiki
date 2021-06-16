@@ -1,0 +1,9 @@
+# Welcome to the SSW.CodeAuditor wiki!
+
+1. Why we are using Golang, Node.js and HTMLHint 
+- Golang is used because it is the best at multi-threading and handles it better than other languages. There was already an example of scanning a site for broken links in Golang
+- We use Node.js to run HTMLHint which is a 
+
+2. Are there any other libraries which Microsoft have developed which could replace the current HTMLHint
+- As of now, we haven't found any Microsoft alternative for HTML static code analysis 
+
