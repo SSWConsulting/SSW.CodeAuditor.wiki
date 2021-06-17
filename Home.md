@@ -10,3 +10,5 @@
 3. Are there any other libraries which Microsoft have developed which could replace the current HTMLHint
 - As of now, we haven't found any Microsoft alternative for HTML static code analysis 
 
+4. CodeAuditor's Architecture Diagram
+![Untitled Diagram](https://user-images.githubusercontent.com/67776356/122312685-13ba9a00-cf58-11eb-8c0c-fba8dcb09fb3.png)
