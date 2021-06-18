@@ -1,8 +1,8 @@
 # Welcome to the SSW.CodeAuditor wiki!
 
 1. Why we are using Golang, Node.js and HTMLHint 
-- Golang is used because it is the best at multi-threading and handles it better than other languages. There was already an example of scanning a site for broken links in Golang
-- We use Node.js to run HTMLHint which is a 
+- Golang is used because it is the best at multi-threading and handles it better than other languages. There was already an example of scanning a site for broken links in Golang 
+- We use Node.js to run HTMLHint 
 
 2. Is this the correct way to implement rules checking?
 - According to HTMLHint, this is the accurate way of implementing rules to check for HTML standards
