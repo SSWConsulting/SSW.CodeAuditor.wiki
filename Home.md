@@ -2,8 +2,10 @@
 
 **1. Why we are using Golang?**
 - Golang allows massive multithreading, concurrency, and performance under pressure which is needed when crawling websites that could contain massive amount of contents
-- Golang is built for high concurrency thanks to its unique Goroutines and Channels feature that is not available in Java or .NET (https://www.golangprograms.com/go-language/concurrency.html)
-- Golang has been gaining popularity in micro service architecture (https://qarea.com/blog/why-you-should-write-your-next-microservice-using-golang)
+- Golang is built for high concurrency thanks to its unique Goroutines and Channels feature that is not available in Java or .NET   
+  https://www.golangprograms.com/go-language/concurrency.html
+- Golang has been gaining popularity in micro service architecture  
+  https://qarea.com/blog/why-you-should-write-your-next-microservice-using-golang
 
 **2. Is this the correct way to implement rules checking?**
 - According to HTMLHint, this is the accurate way of implementing rules to check for HTML standards
