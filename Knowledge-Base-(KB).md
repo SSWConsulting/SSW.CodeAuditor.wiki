@@ -8,7 +8,7 @@
 
 **Figure: Microsoft website returning CORS network errors**
 
-## Known websites that has anti web scraping measures
+### Known websites that has anti web scraping measures
 - In CodeAuditor, a designated section is allocated to record instances of unsuccessful scraping attempts. 
 - The following is a list of websites that are recognized to have implemented anti-web scraping measures:
 1. https://learn.microsoft.com/en-us/
