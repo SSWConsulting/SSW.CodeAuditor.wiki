@@ -1,4 +1,4 @@
-# Welcome to the SSW.CodeAuditor wiki!
+# Welcome to the SSW.CodeAuditor Wiki!
 
 **1. Why we are using Golang?**
 - Golang boasts the ability to support extensive multithreading, concurrency, and optimal performance, a necessity when crawling websites of significant size and content volume.
