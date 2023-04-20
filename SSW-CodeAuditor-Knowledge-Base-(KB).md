@@ -10,8 +10,8 @@
 ### Known websites that has anti web scraping measures
 - In CodeAuditor, a designated section is allocated to record instances of unsuccessful scraping attempts. 
 - The following is a list of websites that are recognized to have implemented anti-web scraping measures:
-1. https://learn.microsoft.com/en-us/
-2. https://support.google.com/
-3. https://twitter.com/
-3. https://marketplace.visualstudio.com/
-4. https://www.nuget.org/
+  - https://learn.microsoft.com/en-us/
+  - https://support.google.com/
+  - https://twitter.com/
+  - https://marketplace.visualstudio.com/
+  - https://www.nuget.org/
