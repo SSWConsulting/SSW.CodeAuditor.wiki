@@ -1,3 +1,5 @@
+# Welcome to the SSW.CodeAuditor KB!
+
 **Why are some working websites reported as broken in CodeAuditor?**
 - After verifying, we discovered that certain websites such as Microsoft and Twitter employ measures against web scraping. These measures may include login authentication or the generation of multiple CORS network errors, as shown in the below screenshot. As a result, although the websites continue to function normally, CodeAuditor labels them as errors in its reports.
 - To address this issue, we propose to exclude these sites from our analysis altogether. 
