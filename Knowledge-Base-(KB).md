@@ -9,7 +9,8 @@
 **Figure: Microsoft website returning CORS network errors**
 
 ## Known websites that has anti web scraping measures
-
+- After
+ 
 1. https://learn.microsoft.com/en-us/
 2. https://support.google.com/
 3. https://twitter.com/
