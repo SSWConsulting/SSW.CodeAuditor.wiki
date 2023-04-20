@@ -16,15 +16,7 @@
 - With Firebase handling the bulk of operational tasks, developers are afforded the luxury of dedicating additional time towards app development.
 - Firebase offers a rapid means of validating app concepts, allowing for effortless migration to a more robust "enterprise" configuration.
 
-**5. Why are some working websites reported as broken in CodeAuditor?**
-- After verifying, we discovered that certain websites such as Microsoft and Twitter employ measures against web scraping. These measures may include login authentication or the generation of multiple CORS network errors, as shown in the below screenshot. As a result, although the websites continue to function normally, CodeAuditor labels them as errors in its reports.
-- To address this issue, we propose to exclude these sites from our analysis altogether. 
-
-![image](https://user-images.githubusercontent.com/67776356/233236949-bc524178-04e9-4d09-a536-268218788fe4.png)
-
-**Figure: Microsoft website returning CORS network errors**
-
-**6. CodeAuditor's Architecture Diagram**
+**5. CodeAuditor's Architecture Diagram**
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/67776356/122312685-13ba9a00-cf58-11eb-8c0c-fba8dcb09fb3.png)
 
