@@ -1,7 +1,7 @@
 # Welcome to the SSW.CodeAuditor KB!
 
 ## Why are some working websites reported as broken in CodeAuditor?
-- After verifying, we discovered that certain websites such as Microsoft and Twitter employ measures against web scraping. These measures may include login authentication or the generation of multiple CORS network errors, as shown in the below screenshot. As a result, although the websites continue to function normally, CodeAuditor labels them as errors in its reports.
+- After verifying, we discovered that certain websites such as Microsoft and Twitter employ measures against web scraping. These measures may include login authentication or the generation of multiple CORS network errors, as shown in the below screenshot. As a result, although the websites continue to function normally, CodeAuditor labels them as errors in its reports. 
 - To address this issue, we still include these sites in the analysis report but list them under the Non-scrapable sites section.
 
 ![image](https://user-images.githubusercontent.com/67776356/233236949-bc524178-04e9-4d09-a536-268218788fe4.png)
@@ -17,7 +17,7 @@
   - https://www.nuget.org/
 
 ## Supported Glob Patterns when adding Ignored Urls
-- Within CodeAuditor, we offer a functionality allowing users to incorporate URLs into a designated "Ignored List". This list encompasses URLs that are intentionally excluded from the scanning process due to various reasons such as when the user knows in prior that a particular URL is unscannable. By adding URLs to the Ignored List, users effectively exclude them from the generated report, thereby facilitating a more refined and accurate scanning experience. 
+- Within CodeAuditor, we offer a functionality allowing users to incorporate URLs into a designated "Ignored List". This list encompasses URLs that are intentionally excluded from the scanning process due to various reasons such as when the user knows in prior that a particular URL is unscannable. By adding URLs to the Ignored List, users effectively exclude them from the generated report, thereby facilitating a more refined and accurate scanning experience. 🤖
 - When adding to the "Ignored URL List", users have the option to utilize Glob Patterns to precisely define which URLs they wish to exclude. CodeAuditor supports various Glob Patterns, which are detailed below along with corresponding examples:
 
 1. Asterisk (*) - Matches any sequence of characters within a single path segment.
