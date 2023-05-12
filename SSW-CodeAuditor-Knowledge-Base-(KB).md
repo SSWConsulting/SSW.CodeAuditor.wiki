@@ -15,3 +15,37 @@
   - https://twitter.com/
   - https://marketplace.visualstudio.com/
   - https://www.nuget.org/
+
+## Supported Glob Patterns when adding Ignored Urls
+- Within CodeAuditor, we offer a notable functionality allowing users to incorporate URLs into a designated "Ignored List". This list encompasses URLs that are intentionally excluded from the scanning process due to various reasons such as when the user knows in prior that a particular URL is unscannable. By adding URLs to the Ignored List, users effectively exclude them from the generated report, thereby facilitating a more refined and accurate scanning experience. 
+- When adding to the "Ignored URL List", users have the option to utilize Glob Patterns to precisely define which URLs they wish to exclude. CodeAuditor supports various Glob Patterns, which are detailed below along with corresponding examples:
+
+1. Asterisk (*) - Matches any sequence of characters within a single path segment.
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/*/page` matches `example.com/123/page` and `example.com/abc/page`.
+
+2. Double Asterisk (**) - Matches any sequence of characters across multiple path segments. 
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/**` matches `example.com/123/page`, `example.com/abc/def/page`, or `example.com/page`.
+
+3. Question Mark (?) - Matches any single character within a URL. 
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/page-?.html` matches `example.com/page-1.html` or `example.com/page-a.html`.
+
+4. Character Set ([]) - Matches any single character within the specified set. 
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/page-[123].html` matches `example.com/page-1.html`, `example.com/page-2.html`, or `example.com/page-3.html`.
+
+5. Negation (!) - Excludes URLs that match the specified pattern. 
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/!page*.html` excludes URLs like `example.com/page-1.html` or `example.com/page-2.html`.
+
+6. Range (-) - Matches a range of characters within a URL. 
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/page-[1-5].html` matches `example.com/page-1.html`, `example.com/page-2.html`, and `example.com/page-5.html`.
+
+7. Brace Expansion ({}) - Matches any of the comma-separated values within the braces. 
+
+&nbsp;&nbsp;&nbsp; Example: `example.com/{page,post}.html` matches `example.com/page.html` and `example.com/post.html`.
+
+
