@@ -16,6 +16,10 @@
   - https://marketplace.visualstudio.com/
   - https://www.nuget.org/
 
+## Why Artillery Load Test might fail on your URL and how you can fix it
+- Artillery will fail in cases where a discrepancy arises between the domain of the website's cookies and the host domain. Therefore, it is essential to ensure alignment between the domain name specified in the cookie configuration and the host domain name for seamless test execution.
+- If your website is hosted on Azure, make sure to disable ARR Affinity
+
 ## Supported Glob Patterns when adding Ignored Urls
 - 🤖 Within CodeAuditor, we offer a functionality allowing users to incorporate URLs into a designated "Ignored List". This list encompasses URLs that are intentionally excluded from the scanning process due to various reasons such as when the user knows in prior that a particular URL is unscannable. By adding URLs to the Ignored List, users effectively exclude them from the generated report, thereby facilitating a more refined and accurate scanning experience. 
 - When adding to the "Ignored URL List", users have the option to utilize Glob Patterns to precisely define which URLs they wish to exclude. CodeAuditor supports various Glob Patterns, which are detailed below along with corresponding examples:
